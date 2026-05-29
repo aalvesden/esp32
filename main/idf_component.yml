@@ -1,0 +1,5 @@
+## IDF Component Manager Manifest File
+dependencies:
+  espressif/mqtt: "*"
+  idf:
+    version: ">=5.0"
